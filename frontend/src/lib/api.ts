@@ -1,8 +1,8 @@
 
 import type { Product, Category } from "./products";
-
-// const API_BASE_URL = "http://localhost:8080/api/products";
-const API_BASE_URL = import.meta.env["VITE_API_BASE_URL"] || "http://localhost:8080/api/products";
+const API_BASE_URL =
+  import.meta.env["VITE_API_BASE_URL"] ||
+  "http://localhost:8081/api/products";
 interface BackendProduct {
   id: string;
   name: string;
