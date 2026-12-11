@@ -21,7 +21,7 @@ interface BackendProduct {
   fuelType?: string | null;
   transmission?: string | null;
   mileage?: number;
-  seatingCapacity?: number;
+  seatingCapacity?: number; 
 
   // Laptop specifications
   cpuBrand?: string;
